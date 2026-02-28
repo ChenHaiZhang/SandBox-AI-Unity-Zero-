@@ -1,0 +1,5 @@
+sceneSetups:
+- path: "Assets/Scenes/\u521D\u89C1\u6D1E\u5929.scene"
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0

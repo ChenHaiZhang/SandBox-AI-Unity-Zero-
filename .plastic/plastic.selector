@@ -1,0 +1,4 @@
+repository "灵台方寸山，斜月三星洞@tj_worldloagic@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
